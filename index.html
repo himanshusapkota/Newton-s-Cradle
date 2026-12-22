@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newton's Cradle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Newton's Cradle</h1>
+
+  <div class="cradle">
+    <div class="frame-top"></div>
+    <div class="frame-leg left"></div>
+    <div class="frame-leg right"></div>
+    <div class="frame-base"></div>
+
+    <div class="pendulum" style="left: 105px;"><div class="string"></div><div class="ball"></div></div>
+    <div class="pendulum" style="left: 155px;"><div class="string"></div><div class="ball"></div></div>
+    <div class="pendulum" style="left: 205px;"><div class="string"></div><div class="ball"></div></div>
+    <div class="pendulum" style="left: 255px;"><div class="string"></div><div class="ball"></div></div>
+    <div class="pendulum" style="left: 305px;"><div class="string"></div><div class="ball"></div></div>
+  </div>
+
+  <div class="buttons">
+    <button id="playButton">Play</button>
+    <button id="resetButton">Reset</button>
+  </div>
+
+  <div class="content">
+
+    <h2 class="question">What is a Newton's Cradle?</h2>
+    <div class="answer">
+      <p>A Newton's Cradle is a device used to demonstrate the law of conservation of momentum and the law of conservation of energy. It consists of identical metal balls suspended by strings in a straight line. The balls are placed close to each other so that they just touch.</p>
+    </div>
+
+    <h2 class="question">What happens when the first ball hits the others?</h2>
+    <div class="answer">
+      <p>When the first ball is pulled back and released, it swings forward and hits the other balls. As a result, the ball at the opposite end swings outward. The balls in the middle hardly move because the impact passes through them.</p>
+    </div>
+
+    <h2 class="question">Why does the last ball swing out?</h2>
+    <div class="answer">
+      <p>When the first ball strikes the others, its momentum and energy are transferred through the middle balls. This transfer causes the last ball to move outward. The same process happens again when the ball swings back.</p>
+    </div>
+
+    <h2 class="question">What is momentum?</h2>
+    <div class="answer">
+      <p>Momentum is the quantity of motion possessed by a moving object. It depends on the mass and velocity of the object. In simple words, a heavier object or a faster-moving object has greater momentum. Its formula is momentum = mass × velocity (p = mv).</p>
+    </div>
+
+    <h2 class="question">What does conservation of momentum mean?</h2>
+    <div class="answer">
+      <p>The law of conservation of momentum states that the total momentum of a system remains constant if no external force acts on it. In Newton's Cradle, the momentum of the first ball is transferred through the other balls and causes the last ball to move.</p>
+    </div>
+
+    <h2 class="question">What does energy have to do with it?</h2>
+    <div class="answer">
+      <p>When a ball is lifted, it gains potential energy. As it moves downward, this energy changes into kinetic energy. During the collision, the kinetic energy is transferred through the balls, allowing the ball at the opposite end to swing outward.</p>
+    </div>
+
+    <h2 class="question">Why do the middle balls hardly move?</h2>
+    <div class="answer">
+      <p>The middle balls are placed close together, so the impact passes through them very quickly. Since all the balls have nearly equal mass and the collisions are almost elastic, the middle balls hardly move visibly while the last ball swings outward.</p>
+    </div>
+
+    <h2 class="question">What happens if I lift two balls?</h2>
+    <div class="answer">
+      <p>If two balls are lifted and released together, two balls at the opposite end will swing outward. This happens because both momentum and kinetic energy are transferred during the collision. The same principle applies when more than one ball is released.</p>
+    </div>
+
+    <h2 class="question">Why do the balls stop after a while?</h2>
+    <div class="answer">
+      <p>The balls do not swing forever because some of their mechanical energy is gradually lost due to air resistance, friction and the sound produced during collisions. Because of these small energy losses, the movement becomes weaker and eventually stops.</p>
+    </div>
+
+    <h2 class="question">Why are the balls made of metal?</h2>
+    <div class="answer">
+      <p>Metal balls are used because they are hard, strong and do not easily change their shape during collisions. This helps them transfer momentum and energy efficiently. As a result, the movement of the balls can be observed more clearly.</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

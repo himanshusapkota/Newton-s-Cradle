@@ -1,0 +1,49 @@
+body {
+  font-family: cursive;
+  text-align: center;
+}
+
+.cradle {
+  position: relative;
+  width: 460px;
+  height: 230px;
+  margin: 0 auto;
+  border: 3px solid #333;
+  border-bottom: none;
+}
+
+.pendulum {
+  position: absolute;
+  width: 50px;
+  transform-origin: 50% 0;
+}
+
+.string {
+  width: 2px;
+  height: 150px;
+  margin: 0 auto;
+  background: #333;
+}
+
+.ball {
+  width: 46px;
+  height: 46px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  background: silver;
+}
+
+button {
+  margin: 30px 8px;
+  padding: 6px 22px;
+  font-family: inherit;
+  border: 2px solid #333;
+}
+
+.answer {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  padding: 5px 20px;
+  border: 2px solid #333;
+  text-align: left;
+}
